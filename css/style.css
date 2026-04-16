@@ -1,0 +1,58 @@
+/*estilo geral da página */
+body {
+font-family: Arial, sans-serif;/*define a fonte da página */
+background-color: #371c38;/*cor da fundo escura*/
+color: rgb(0, 0, 0) /*cor do texto branca*/;
+display: flex;/*alinha os itens no centro da página*/
+justify-content: center;/*alinha os itens no centro da página*/
+margin-top: 50px;/*espaçamento superior*/
+}
+
+/*caixa principal*/
+.container {
+    background: #02ff6b;/*cor de fundo da caixa*/
+    padding: 20px;/*espaçamento interno da caixa*/
+    border-radius: 10px;/*borda arredondada*/
+    width: 300px;/*largura da caixa*/
+}
+
+/*campo de input*/
+input {
+    width: 70%; /* ocupa 70% da largura da caixa */
+    padding: 8px; /* espaçamento interno do campo de input */
+}
+
+/*botão*/
+button{
+    padding: 8px; /* espaçamento interno do botão */
+    cursor: pointer; /* cursor de mão ao passar o mouse */;
+}
+
+/*itens da lista*/
+li {
+    margin-top: 10px; /* espaçamento entre os itens da lista */
+    cursor: pointer; /* cursor de mão ao passar o mouse */
+}
+
+/* Cada tarefa vira om "card" (quadrado)*/
+.task-item {
+    background: #ae00ff; /*cor de fundo do card*/
+    padding: 10px; /*espaçamento interno do card*/
+    margin-top: 10px; /*espaçamento entre os cards*/
+    border-radius: 8px; /*borda arredondada do card*/
+
+    display: flex; /*alinha os itens dentro do card*/ 
+    justify-content: space-between; /*espaçamento entre os itens dentro do card*/
+    align-items: center; /*alinha os itens no centro do card*/
+}
+
+/*Texto da terefa*/
+.task-text {
+    flex:1; /*ocupa o espaço restante do card*/
+}
+
+/*Botões de ação (editar e excluir)*/
+.task-buttons buttom{
+    margin-left: 5px; /*espaçamento entre os botões*/
+    cursor: pointer; /*cursor de mão ao passar o mouse*/;
+}
